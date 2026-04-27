@@ -1,0 +1,9 @@
+{
+    "initial_count": 1067371,
+    "removed_duplicates": 34335,
+    "removed_empty_customer_id": 235151,
+    "removed_quantity_le_0": 18390,
+    "removed_price_le_0": 70,
+    "final_count": 779425,
+    "invalid_dates_count": 0
+}
